@@ -95,4 +95,4 @@ Agora que nós já montamos nosso AMBIENTE DE DESENVOLVIMENTO NÍVEL NINTENDO, p
 começar a escrever nossa primeira ROM!
 No próximo capítulo vamos escolher nosso emulador e qual biblioteca vamos usar.
 
->> [Próximo](https://github.com/ATSxp/Game_Boy_files/wiki/0x01-%7C-Emuladore-Bibliotecas) <<
+-- [Próximo](https://github.com/ATSxp/Game_Boy_files/wiki/0x01-%7C-Emuladore-Bibliotecas) --

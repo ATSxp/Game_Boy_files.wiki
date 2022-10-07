@@ -3,8 +3,13 @@
 ## < Introdução >
 ### -- Objetivo --
 Nesta série de tutoriais pretendo ensinar de forma simples há como você 
-pode programar uma ROM de GBA. Vou tentar ensinar o básico enquanto tentamos
-fazer algo jogável.
+pode programar uma ROM de GBA. Vou tentar ensinar o básico e criar um
+jogo.
+
+Estou fazendo isso na esperança de pessoas que amam este console, 
+como eu, possam criar suas ROMs sem precisar ir pesquisar centenas de 
+páginas gringas e no fim não conseguir fazer nada, e quero que o movimento
+de *Homebrewers* de Game Boy cresça no meu país.
 
 ### -- Porque C++? --
 Para esta jornada, vamos usar a linguagem C++, aí você me pergunta

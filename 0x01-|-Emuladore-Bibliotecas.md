@@ -84,7 +84,7 @@ a **Tonc's Text Engine**. E se acrescentarmos a questão de que também há um e
 tutorial bem explicado sobre como desenvolver no GBA usando Libtonc, não preciso
 nem dizer qual será a biblioteca que iremos usar.
 
-*jogo que fiz usando Libtonc*
+*[jogo que fiz usando Libtonc](https://atsxp.itch.io/get-the-coin)*
 
 ![game_with_tonc](https://user-images.githubusercontent.com/92697714/194635195-42bda79e-c499-4dbe-9baf-e370f8510000.png)
 

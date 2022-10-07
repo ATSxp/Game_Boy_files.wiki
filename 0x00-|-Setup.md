@@ -1,4 +1,4 @@
-# << Desenvolvimento no Game Boy Advance >>
+# << Montando o ambiente >>
 
 ## < Introdução >
 ### -- Objetivo --

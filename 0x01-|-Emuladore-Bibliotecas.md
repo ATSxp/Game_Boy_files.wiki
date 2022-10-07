@@ -29,10 +29,10 @@ Uma pena o no$gba estar disponível só para
 Windows (se você for um usuário de Linux, tente usar o Wine,
 talvez dê certo), abaixo deixarei dois emuladores ótimos:
 
-- Mgba *(também tem um ótimo depurador e ótimo desempenho, e roda
+- [Mgba](https://mgba.io/downloads.html) *(também tem um ótimo depurador e ótimo desempenho, e roda
 em vários Sistemas)*
 
-- VisualBoyAdvance *(clássico entre a comunidade, não usei muito,
+- [VisualBoyAdvance](https://www.emulator-zone.com/doc.php/gba/vboyadvance.html) *(clássico entre a comunidade, não usei muito,
 mas sei que também tem um depurador)*
 
 Estes emuladores podem não ter toda eficiência técnica do **no$gba**,

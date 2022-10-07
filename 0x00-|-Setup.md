@@ -75,7 +75,7 @@ aqui estão alguns videos ensinando a como instala-lo em sua máquina:
 - Para usuários de Linux: https://youtu.be/8v3Ci_KvMNM
 - Para usuários de Mac: https://youtu.be/npBynWIY5Lg
 
-Caso por alguma razão essas pastas não estiverem no diretório "*dekitPro*":
+Caso por alguma razão essas pastas não estiverem no diretório "*devkitPro*":
 
 ![folders](https://user-images.githubusercontent.com/92697714/194450499-75316597-5be3-4d17-b01a-d144e6bb9b55.PNG)
 
@@ -87,6 +87,7 @@ isso os arquivos vão instalar na pasta normalmente.
 
 ## < Fim do capítulo >
 Agora que nós já montamos nosso AMBIENTE DE DESENVOLVIMENTO NÍVEL NINTENDO, podemos
-começar a escrever nossa primeira ROM.
+começar a escrever nossa primeira ROM!
+No próximo capítulo vamos escolher nosso emulador e qual biblioteca vamos usar.
 
 -- Até --

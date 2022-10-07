@@ -37,10 +37,10 @@ mas sei que também tem um depurador)*
 
 Estes emuladores podem não ter toda eficiência técnica do **no$gba**,
 mas não quer dizer que são horríveis para nosso desenvolvimento, só
-escolhi usar o no$gba pois tem um *Visualizador de VRAM e Fundos* e
-é bem leve. *(não que os emuladores citados acima sejam sugadores de
-memória, mas é sempre legal ter um ambiente de desenvolvimento leve e
-eficiente)*
+escolhi usar o no$gba pois tem um *Visualizador de VRAM e Fundos*
+muito bom e é bem leve. *(não que os emuladores citados acima 
+sejam sugadores de memória, mas é sempre legal ter um ambiente 
+de desenvolvimento leve e eficiente)*
 
 ## < Bibliotecas >
 Quando você começa a estudar o desenvolvimento no GBA, você descobre

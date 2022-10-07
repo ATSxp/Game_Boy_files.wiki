@@ -1,4 +1,3 @@
 # Bem vindo 
 
-## Tutorial
-Desenvolvimento no Game Boy Advance: 
+[Desenvolvimento no Game Boy Advance](https://github.com/ATSxp/Game_Boy_files/wiki/Desenvolvimento-no-Game-Boy-Advance)

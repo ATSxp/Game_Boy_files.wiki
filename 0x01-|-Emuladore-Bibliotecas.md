@@ -61,7 +61,7 @@ e macros*** que podem ajudar no desenvolvimento, também tem muitos exemplos na 
 *examples* no diretório *devkitPro*. Não vou usa-la, pois comparada a
 outras bibliotecas ela tem pouco conteúdo, alguns que eu considero até muito importante.
 
-![libgba_print](https://user-images.githubusercontent.com/92697714/194632862-9af18b56-adf1-48a6-aca4-d89ff9fefa5d.PNG)
+<img src="https://user-images.githubusercontent.com/92697714/194632862-9af18b56-adf1-48a6-aca4-d89ff9fefa5d.PNG" width=500>
 
 ### -- Butano --
 A melhor na atualidade para o desenvolvimento, vem com suporte para todo o hardware
